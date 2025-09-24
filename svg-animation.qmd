@@ -1,0 +1,78 @@
+---
+title: Prueba animar SVG
+
+format: 
+  revealjs: 
+    auto-stretch: false
+  
+revealjs-plugins:
+  - animate
+filters: 
+  - animate
+
+
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+
+## Corazón
+
+\
+
+```yaml { .animate src="img/heart.svg" style="margin: 0 auto; display: block" width=50%}
+setup:
+  - element: "#heart"
+    modifier: function() { this.animate(1500).ease('<>').scale(.8).loop(true,true);}
+    parameters: []
+```
+
+## Peces y pescadores {visibility="hidden"}
+
+![](img/modelo-st-6.svg)
+
+## Peces y pescadores 
+
+```yaml {.animate src="img/modelo-st-6.svg"}
+setup:
+
+  - element: "#peces"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "0"
+  - element: "#dinamica_peces"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "1"
+  - element: "#flota"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "2"
+  - element: "#captura"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "3"
+  - element: "#dinamica_flota"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "4"
+  - element: "#finanzas"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "5"
+  - element: "#dinamica_finanzas"
+    modifier: attr
+    parameters:
+      - class: fragment
+        data-fragment-index: "6"
+
+
+```
